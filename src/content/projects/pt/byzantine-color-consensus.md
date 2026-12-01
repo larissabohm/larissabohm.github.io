@@ -37,6 +37,26 @@ visão diferentes, como Qwen-VL, Gemma e LLaVA.
 Os agentes têm papéis distintos — **descritor**, **crítico**, **revisor** e
 **juiz** — e nenhum resolve a tarefa sozinho.
 
+## Demonstração
+
+O painel do projeto mostra a votação rodada a rodada, das cores fáceis às difíceis. Clique para assistir.
+
+<figure>
+<video controls preload="metadata" playsinline poster="/projects/byzantine-color-consensus/painel-maioria.png" width="900" height="589">
+  <source src="/projects/byzantine-color-consensus/painel-maioria.mp4" type="video/mp4">
+  Seu navegador não reproduz vídeo.
+</video>
+<figcaption>Agregação por maioria simples.</figcaption>
+</figure>
+
+<figure>
+<video controls preload="metadata" playsinline poster="/projects/byzantine-color-consensus/painel-reputacao.png" width="900" height="589">
+  <source src="/projects/byzantine-color-consensus/painel-reputacao.mp4" type="video/mp4">
+  Seu navegador não reproduz vídeo.
+</video>
+<figcaption>Agregação ponderada por reputação.</figcaption>
+</figure>
+
 ## Falhas bizantinas e consenso
 
 O sistema simula agentes que sempre erram, votam ao acaso, são honestos nas

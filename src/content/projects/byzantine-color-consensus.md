@@ -36,6 +36,26 @@ different vision models, such as Qwen-VL, Gemma and LLaVA.
 Agents have distinct roles — **describer**, **critic**, **reviser** and
 **judge** — and none of them solves the task alone.
 
+## Demo
+
+The project dashboard shows voting round by round, from easy to hard colors. Click to play.
+
+<figure>
+<video controls preload="metadata" playsinline poster="/projects/byzantine-color-consensus/painel-maioria.png" width="900" height="589">
+  <source src="/projects/byzantine-color-consensus/painel-maioria.mp4" type="video/mp4">
+  Your browser does not support video.
+</video>
+<figcaption>Simple majority aggregation.</figcaption>
+</figure>
+
+<figure>
+<video controls preload="metadata" playsinline poster="/projects/byzantine-color-consensus/painel-reputacao.png" width="900" height="589">
+  <source src="/projects/byzantine-color-consensus/painel-reputacao.mp4" type="video/mp4">
+  Your browser does not support video.
+</video>
+<figcaption>Reputation-weighted aggregation.</figcaption>
+</figure>
+
 ## Byzantine faults and consensus
 
 The system simulates agents that always vote wrong, vote at random, stay

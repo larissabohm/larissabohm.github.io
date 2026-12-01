@@ -201,6 +201,24 @@ body {
   background: #fff;
 }
 
+.prose figure {
+  margin: 1.5em 0;
+}
+
+.prose video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid rgb(var(--c-line));
+  background: #000;
+}
+
+.prose figcaption {
+  margin-top: 0.5em;
+  font-size: 0.85em;
+  color: rgb(var(--c-muted));
+}
+
 .prose table {
   width: 100%;
   border-collapse: collapse;
